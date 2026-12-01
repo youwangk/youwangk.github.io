@@ -26,7 +26,7 @@
         items: [
             {
                 id: "multi-human-object-interaction",
-                image: "./media/hoi.webp",
+                image: "./media/4dhoi.gif",
                 title: "A Paper on 4D Multi-Human-Object Interaction Reconstruction",
                 authors: "",
                 venue: "To be updated",
