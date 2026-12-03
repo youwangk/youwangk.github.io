@@ -232,7 +232,7 @@ window.CV_DATA = {
 
   // sections/mentoring.tex — bold: true bolds the whole line; boldSpan bolds just that substring.
   mentoring: [
-    { bold: true, text: "Mentored 2 Graduate Juniors & 8 Undergraduate Interns" },
+    { bold: true, text: "Mentored 3 Graduate Juniors & 8 Undergraduate Interns" },
     {
       bold: false,
       text: "Projects led to top-tier publications (RA-L'26, IJCV'26, CVPR'25, AAAI'24, ECCV'22, TVCJ'23)",
