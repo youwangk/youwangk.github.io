@@ -12,6 +12,12 @@
         visibleCount: 5,
         items: [
             {
+                date: "2026-12",
+                title: "FiCA accepted to 3DV 2027",
+                url: "https://youwangk.github.io/FiCA",
+                isNew: true
+            },
+            {
                 date: "2026-11",
                 title: "Updated an overview of my research and papers",
                 url: "./research.html",

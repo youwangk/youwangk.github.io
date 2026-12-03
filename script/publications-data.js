@@ -11,15 +11,16 @@
     window.PUBLICATIONS_DB = {
         abbreviations: [
             ["TPAMI", "IEEE Transactions on Pattern Analysis and Machine Intelligence"],
-            ["IJCV", "International Journal of Computer Vision"],
-            ["TMLR", "Transactions on Machine Learning Research"],
             ["CVPR", "IEEE Conference on Computer Vision and Pattern Recognition"],
+            ["ICLR", "International Conference on Learning Representation"],
             ["ECCV", "European Conference on Computer Vision"],
             ["ICCV", "IEEE International Conference on Computer Vision"],
-            ["ICLR", "International Conference on Learning Representation"],
+            ["3DV", "International Conference on 3D Vision"],
             ["AAAI", "AAAI Conference on Artificial Intelligence"],
             ["BMVC", "British Machine Vision Conference"],
             ["RA-L", "IEEE Robotics and Automation Letters"],
+            ["TMLR", "Transactions on Machine Learning Research"],
+            ["IJCV", "International Journal of Computer Vision"],
             ["TVCJ", "The Visual Computer Journal"]
         ],
 
@@ -111,7 +112,7 @@
                 title: "FiCA: Feed-forward instant Gaussian Codec Avatars from a Single Portrait Image",
                 authors: "Kim Youwang, Zhengyu Yang, Liuhao Ge, Yu Rong, Timur Bagautdinov, Su Zhaoen, Nir Sopher, Jovan Popović, Teng Deng, Tae-Hyun Oh, Chen Cao",
                 cvAuthors: "Kim Youwang, Z. Yang, L. Ge, Y. Rong, T. Bagautdinov, S. Zhaoen, N. Sopher, J. Popović, T. Deng, T.-H. Oh, C. Cao",
-                venue: "Meta Tech Report 2026",
+                venue: "3DV 2027",
                 links: [
                     { name: "Project page", url: "https://youwangk.github.io/FiCA" },
                     { name: "Paper", url: "https://arxiv.org/abs/2606.24232" },
@@ -120,9 +121,9 @@
                 cvHighlight: {
                     order: 2,
                     title: "FiCA: Feed-forward animatable avatar from a selfie,",
-                    collab: "with Meta (Tech report)"
+                    collab: "with Meta (3DV'27)"
                 },
-                cv: [{ category: "conference", order: 4, venue: "Meta Tech Report 2026" }]
+                cv: [{ category: "conference", order: 4, venue: "3DV 2027" }]
             },
             {
                 id: "clip-actor-x",
