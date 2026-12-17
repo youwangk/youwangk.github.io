@@ -59,7 +59,7 @@
                 title: "Extracting Neural Materials from Images",
                 authors: "Kim Youwang, Jon Hasselgren, Peter Kocsis, Andrea Weidlich, Tae-Hyun Oh, Jacob Munkberg",
                 cvAuthors: "Kim Youwang, J. Hasselgren, P. Kocsis, A. Weidlich, T.-H. Oh, J. Munkberg",
-                venue: "NVIDIA Tech Report 2026",
+                venue: "ICLR 2027",
                 links: [
                     { name: "Project page", url: "https://nvlabs.github.io/neumatex/" },
                     { name: "Paper", url: "https://nvlabs.github.io/neumatex/assets/paper.pdf" },
@@ -69,9 +69,9 @@
                 cvHighlight: {
                     order: 1,
                     title: "NeuMatEx: Extracting neural materials from images,",
-                    collab: "with NVIDIA (Tech report)"
+                    collab: "with NVIDIA (ICLR'27)"
                 },
-                cv: [{ category: "conference", order: 3, venue: "NVIDIA Tech Report 2026" }]
+                cv: [{ category: "conference", order: 3, venue: "ICLR 2027" }]
             },
             {
                 id: "robot-state-estimation",

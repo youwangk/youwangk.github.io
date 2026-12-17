@@ -42,7 +42,7 @@ window.CV_DATA = {
       text: "**" + cvEntries.length + " publications (" +
         cvEntries.filter(function (entry) {
           return /^Kim Youwang(?:\*|,)/.test(entry.authors);
-        }).length + " as 1st author)** in top conferences {CVPR, ECCV, ICLR, AAAI, etc}, journals {TPAMI, IJCV, TMLR, RA-L, etc} and tech reports {NVIDIA, Meta}",
+        }).length + " as 1st author)** in top conferences {CVPR, ECCV, ICLR, AAAI, etc} and journals {TPAMI, IJCV, TMLR, RA-L, etc}",
     },
     {
       label: "Industry / academia experience",
