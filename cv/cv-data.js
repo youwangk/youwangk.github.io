@@ -58,7 +58,7 @@ window.CV_DATA = {
     },
     {
       label: "Academic activity",
-      text: "**Area Chair for CVPR 2027**; reviewed > 50 papers for journals {TPAMI, IJCV, TOG, etc} and conferences {CVPR, ICCV, ECCV, SIGGRAPH(+Asia), NeurIPS, ICML, ICLR, etc}",
+      text: "**Area Chair for CVPR & ICCV 2027**; reviewed > 50 papers for journals {TPAMI, TOG, etc} and conferences {CVPR, ICCV, ECCV, SIGGRAPH(+Asia), NeurIPS, ICML, ICLR, etc}",
     },
   ],
 
@@ -247,6 +247,7 @@ window.CV_DATA = {
       title: "Area Chair",
       items: [
         { name: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)", years: "2027" },
+        { name: "IEEE/CVF International Conference on Computer Vision (ICCV)", years: "2027" },
       ],
     },
     journalReviewer: {

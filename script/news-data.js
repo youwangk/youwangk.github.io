@@ -13,6 +13,12 @@
         items: [
             {
                 date: "2026-12",
+                title: "Will serve as an Area Chair for ICCV 2027",
+                url: "https://iccv.thecvf.com/",
+                isNew: true
+            },
+            {
+                date: "2026-12",
                 title: "FiCA accepted to 3DV 2027",
                 url: "https://youwangk.github.io/FiCA",
                 isNew: true
