@@ -191,6 +191,9 @@ html {
 .home-page .hero-links a:hover,
 .home-page .pub-link:hover { color: var(--home-green); text-decoration: underline; }
 
+.home-page .hero-name-ko { white-space: nowrap; }
+/* Hangul is not in Inter; Pretendard is drawn to pair with it */
+.home-page .hero-name-ko [lang="ko"] { font-family: 'Pretendard Variable', Pretendard, -apple-system, sans-serif; letter-spacing: 0; }
 .home-page .hero-tagline { margin: 0 0 16px; color: var(--home-muted); font-size: 16px; }
 .home-page .hero-tagline span { white-space: nowrap; }
 .home-page .hero-bio { color: #000; font-size: 16px; line-height: 1.72; }

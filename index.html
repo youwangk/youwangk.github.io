@@ -24,6 +24,8 @@
     <!-- Shared base styles followed by the homepage-specific layout. -->
     <link rel="stylesheet" href="./style.css">
     <link rel="stylesheet" href="./style_home.css">
+    <!-- Pretendard for the Korean name; dynamic subset fetches only the glyphs used. -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -65,7 +67,7 @@
             <div class="container hero-grid">
                 <img class="hero-photo" src="./media/profile.jpg" alt="Portrait of Youwang Kim" width="480" height="640" decoding="async" fetchpriority="high">
                 <div class="hero-content">
-                    <h1 class="hero-name" id="page-title">Youwang Kim</h1>
+                    <h1 class="hero-name" id="page-title">Youwang Kim <span class="hero-name-ko">· <span lang="ko">김유왕</span></span></h1>
                     <p class="hero-tagline"><span>Final-year Ph.D. Student at POSTECH,</span> <span>Research Intern at NVIDIA</span></p>
                     <div class="hero-bio">
                         <p>I am a research intern at <a href="https://research.nvidia.com/labs/rtr/" target="_blank" rel="noopener noreferrer">NVIDIA Real-Time Graphics Research</a> and a final-year Ph.D. student at <a href="https://www.postech.ac.kr/eng/index.do#;" target="_blank" rel="noopener noreferrer">POSTECH</a>, advised by <a href="https://ami.kaist.ac.kr/members/tae-hyun-oh" target="_blank" rel="noopener noreferrer">Tae-Hyun Oh</a>.
