@@ -74,6 +74,25 @@
                 cv: [{ category: "conference", order: 3, venue: "ICLR 2027" }]
             },
             {
+                id: "fica",
+                image: "./media/face_avatar.gif",
+                title: "FiCA: Feed-forward instant Gaussian Codec Avatars from a Single Portrait Image",
+                authors: "Kim Youwang, Zhengyu Yang, Liuhao Ge, Yu Rong, Timur Bagautdinov, Su Zhaoen, Nir Sopher, Jovan Popović, Teng Deng, Tae-Hyun Oh, Chen Cao",
+                cvAuthors: "Kim Youwang, Z. Yang, L. Ge, Y. Rong, T. Bagautdinov, S. Zhaoen, N. Sopher, J. Popović, T. Deng, T.-H. Oh, C. Cao",
+                venue: "3DV 2027",
+                links: [
+                    { name: "Project page", url: "https://youwangk.github.io/FiCA" },
+                    { name: "Paper", url: "https://arxiv.org/abs/2606.24232" },
+                    { name: "Video", url: "https://youtu.be/oIW3ZooWaQw" }
+                ],
+                cvHighlight: {
+                    order: 2,
+                    title: "FiCA: Feed-forward animatable avatar from a selfie,",
+                    collab: "with Meta (3DV'27)"
+                },
+                cv: [{ category: "conference", order: 4, venue: "3DV 2027" }]
+            },
+            {
                 id: "robot-state-estimation",
                 image: "./media/drip.gif",
                 title: "DRIP: Self-Improving Robot State Estimation In-the-Wild via Dense Robot-Fitting In the LooP",
@@ -105,25 +124,6 @@
                     collab: "with Univ. of Tübingen (CVPR'26)"
                 },
                 cv: [{ category: "conference", order: 5, venue: "CVPR 2026" }]
-            },
-            {
-                id: "fica",
-                image: "./media/face_avatar.gif",
-                title: "FiCA: Feed-forward instant Gaussian Codec Avatars from a Single Portrait Image",
-                authors: "Kim Youwang, Zhengyu Yang, Liuhao Ge, Yu Rong, Timur Bagautdinov, Su Zhaoen, Nir Sopher, Jovan Popović, Teng Deng, Tae-Hyun Oh, Chen Cao",
-                cvAuthors: "Kim Youwang, Z. Yang, L. Ge, Y. Rong, T. Bagautdinov, S. Zhaoen, N. Sopher, J. Popović, T. Deng, T.-H. Oh, C. Cao",
-                venue: "3DV 2027",
-                links: [
-                    { name: "Project page", url: "https://youwangk.github.io/FiCA" },
-                    { name: "Paper", url: "https://arxiv.org/abs/2606.24232" },
-                    { name: "Video", url: "https://youtu.be/oIW3ZooWaQw" }
-                ],
-                cvHighlight: {
-                    order: 2,
-                    title: "FiCA: Feed-forward animatable avatar from a selfie,",
-                    collab: "with Meta (3DV'27)"
-                },
-                cv: [{ category: "conference", order: 4, venue: "3DV 2027" }]
             },
             {
                 id: "clip-actor-x",

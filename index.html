@@ -51,9 +51,9 @@
             </button>
             <ul class="nav-links" id="nav-links">
                 <li><a href="#about">About</a></li>
-                <li><a href="#news">News</a></li>
-                <li><a href="#experience">Experience</a></li>
+                <!-- <li><a href="#news">News</a></li> -->
                 <li><a href="#research">Research</a></li>
+                <li><a href="#experience">Experience</a></li>
                 <li><a href="#publications">Publications</a></li>
                 <li><a href="#service">Service</a></li>
             </ul>
@@ -63,9 +63,10 @@
     <main id="main-content">
         <section class="hero" id="about" aria-labelledby="page-title">
             <div class="container hero-grid">
-                <img class="hero-photo" src="./media/profile.jpeg" alt="Portrait of Youwang Kim" width="480" height="640" decoding="async" fetchpriority="high">
+                <img class="hero-photo" src="./media/profile.jpg" alt="Portrait of Youwang Kim" width="480" height="640" decoding="async" fetchpriority="high">
                 <div class="hero-content">
                     <h1 class="hero-name" id="page-title">Youwang Kim</h1>
+                    <p class="hero-tagline"><span>Ph.D. Student at <a href="https://www.postech.ac.kr/eng/index.do" target="_blank" rel="noopener noreferrer">POSTECH</a>,</span> <span>Research Intern at <a href="https://research.nvidia.com/labs/rtr/" target="_blank" rel="noopener noreferrer">NVIDIA</a></span></p>
                     <div class="hero-bio">
                         <p>I am a research intern at <a href="https://research.nvidia.com/labs/rtr/" target="_blank" rel="noopener noreferrer">NVIDIA Real-Time Graphics Research</a> and a final-year Ph.D. student at <a href="https://www.postech.ac.kr/eng/index.do#;" target="_blank" rel="noopener noreferrer">POSTECH</a>, advised by <a href="https://ami.kaist.ac.kr/members/tae-hyun-oh" target="_blank" rel="noopener noreferrer">Tae-Hyun Oh</a>.
                             My research aims to recreate the interactive physical world in full detail: people and the objects and scenes they interact with. I pursue this by combining large-scale generative models with graphics-native representations that can be animated, relit, and rendered in real time. Ultimately, I envision such digital twins as a canvas for human creativity and a training ground for physical agents.</p>
@@ -75,7 +76,6 @@
                         <a href="./cv.html">CV</a>
                         <a href="./research.html" target="_blank" rel="noopener noreferrer">Research</a>
                         <a href="https://scholar.google.com/citations?user=gKXTrF8AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Scholar</a>
-                        <a href="https://github.com/Youwang-Kim" target="_blank" rel="noopener noreferrer">GitHub</a>
                         <a href="https://www.linkedin.com/in/youwang-kim/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                         <a href="https://x.com/youwangk" target="_blank" rel="noopener noreferrer">Twitter</a>
                     </div>
@@ -83,6 +83,36 @@
             </div>
         </section>
 
+        <section id="research" aria-labelledby="research-heading">
+            <div class="container">
+                <div class="section-head-row">
+                    <h2 class="section-heading" id="research-heading">Recreating the Interactive Physical World</h2>
+                    <a class="section-more" href="./research.html">Research overview →</a>
+                </div>
+                <div class="research-grid">
+                    <article class="research-item fade-in">
+                        <div>
+                            <span class="research-media"><img src="./media/eff_face_avatar.gif" alt="Gaussian head avatars built from a selfie video" width="480" height="204" loading="lazy" decoding="async"></span>
+                            <span class="research-copy"><strong>Digital humans</strong><span>People are the center of the world I want to recreate. I build photorealistic 3D humans from casual inputs, ready to animate in real time.</span></span>
+                        </div>
+                    </article>
+                    <article class="research-item fade-in">
+                        <div>
+                            <span class="research-media"><img src="./media/neumatex_teaser.gif" alt="Neural materials extracted from photographs" width="480" height="261" loading="lazy" decoding="async"></span>
+                            <span class="research-copy"><strong>Objects and scenes</strong><span>People never act in an empty space. I recreate the 3D objects and scenes around them, with physically-grounded shapes and materials.</span></span>
+                        </div>
+                    </article>
+                    <article class="research-item fade-in">
+                        <div>
+                            <span class="research-media"><img src="./media/4dhoi.gif" alt="4D reconstruction of multiple people interacting with objects" width="480" height="270" loading="lazy" decoding="async"></span>
+                            <span class="research-copy"><strong>Motion and interaction</strong><span>A digital twin is only interactive if it moves like real. I recover how humans, robots and animals move and interact with objects in 4D.</span></span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- News hidden for now.
         <section id="news" aria-labelledby="news-heading">
             <div class="container">
                 <h2 class="section-heading" id="news-heading">News</h2>
@@ -90,6 +120,7 @@
                 <noscript><p class="noscript-message">JavaScript is required to display the news list.</p></noscript>
             </div>
         </section>
+        -->
 
         <section id="experience" aria-labelledby="experience-heading">
             <div class="container">
@@ -171,38 +202,6 @@
                             <p class="affil-dates">Sep '20 - Feb '27 (Exp.)</p>
                             <!-- <p class="affil-detail">Advised by <a href="https://ami.kaist.ac.kr/members/tae-hyun-oh" target="_blank" rel="noopener noreferrer">Tae-Hyun Oh</a></p> -->
                         </div>
-                    </article>
-                </div>
-            </div>
-        </section>
-
-        <section id="research" aria-labelledby="research-heading">
-            <div class="container">
-                <h2 class="section-heading" id="research-heading">Selected Research</h2>
-                <div class="research-grid">
-                    <article class="research-item fade-in">
-                        <a href="https://nvlabs.github.io/neumatex/" target="_blank" rel="noopener noreferrer">
-                            <span class="research-media"><img src="./media/neumatex_teaser.gif" alt="NeuMatEx material reconstruction results" width="480" height="261" loading="lazy" decoding="async"></span>
-                            <span class="research-copy"><strong>NeuMatEx</strong><small>ICLR 2027</small><span>Neural materials from images</span></span>
-                        </a>
-                    </article>
-                    <article class="research-item fade-in">
-                        <a href="https://youwangk.github.io/elite" target="_blank" rel="noopener noreferrer">
-                            <span class="research-media"><img src="./media/eff_face_avatar.gif" alt="ELITE Gaussian head avatar results" width="480" height="204" loading="lazy" decoding="async"></span>
-                            <span class="research-copy"><strong>ELITE</strong><small>CVPR 2026</small><span>Head avatars from selfie video</span></span>
-                        </a>
-                    </article>
-                    <article class="research-item fade-in">
-                        <a href="https://youwangk.github.io/FiCA" target="_blank" rel="noopener noreferrer">
-                            <span class="research-media"><img src="./media/face_avatar.gif" alt="FiCA single-image avatar results" width="480" height="220" loading="lazy" decoding="async"></span>
-                            <span class="research-copy"><strong>FiCA</strong><small>3DV 2027</small><span>Instant avatars from one portrait</span></span>
-                        </a>
-                    </article>
-                    <article class="research-item fade-in">
-                        <a href="https://youwangk.github.io/paint-it" target="_blank" rel="noopener noreferrer">
-                            <span class="research-media"><img src="./media/paint_it.jpg" alt="Paint-it text-to-texture synthesis results" width="1920" height="1080" loading="lazy" decoding="async"></span>
-                            <span class="research-copy"><strong>Paint-it</strong><small>CVPR 2024</small><span>PBR material maps from text</span></span>
-                        </a>
                     </article>
                 </div>
             </div>

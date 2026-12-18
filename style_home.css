@@ -53,11 +53,11 @@ html {
     display: inline-block;
     width: auto;
     margin: 0 0 24px;
-    padding: 0 0 9px;
-    border-bottom: 2px solid var(--home-green);
+    padding: 0;
+    border-bottom: 0;
     color: var(--home-text);
-    font-size: 22px;
-    line-height: 1.25;
+    font-size: 30px;
+    line-height: 1.2;
     letter-spacing: -0.02em;
 }
 
@@ -139,24 +139,25 @@ html {
 
 .home-page .hero-grid {
     display: grid;
-    grid-template-columns: 200px minmax(0, 1fr);
+    grid-template-columns: 228px minmax(0, 1fr);
     align-items: start;
     gap: 28px;
 }
 
-/* Keeps the file's own 3:4 ratio, pinned to the top of the name.
+/* Spans from the top of the name's caps to the bottom of the link buttons.
  * The 10px offset is the 42px name's half-leading + ascender gap above the caps. */
 .home-page .hero-photo {
     align-self: start;
     margin-top: 10px;
     width: 100%;
-    height: auto;
+    height: calc(100% - 10px);
+    object-fit: cover;
     border-radius: var(--home-radius-sm);
     box-shadow: 0 5px 22px rgba(32, 42, 20, 0.13);
 }
 
 .home-page .hero-name {
-    margin: 0 0 16px;
+    margin: 0 0 4px;
     color: var(--home-text);
     font-size: 42px;
     line-height: 1.2;
@@ -197,6 +198,8 @@ html {
     transform: translateY(-1px);
 }
 
+.home-page .hero-tagline { margin: 0 0 16px; color: var(--home-muted); font-size: 16px; }
+.home-page .hero-tagline span { white-space: nowrap; }
 .home-page .hero-bio { color: #000; font-size: 16px; line-height: 1.72; }
 .home-page .hero-bio p { margin: 0; }
 .home-page .hero-bio a { font-weight: 400; }
@@ -339,13 +342,12 @@ html {
 /* Selected research */
 .home-page .research-grid {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 20px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
 }
 
 .home-page .research-item { min-width: 0; text-align: left; }
-.home-page .research-item > a { display: block; color: var(--home-text); }
-.home-page .research-item > a:hover { text-decoration: none; }
+.home-page .research-item > div { color: var(--home-text); }
 
 .home-page .research-media {
     display: flex;
@@ -357,7 +359,6 @@ html {
     border-radius: var(--home-radius-sm);
     background: #fff;
     box-shadow: var(--home-shadow-sm);
-    transition: box-shadow 0.2s ease, transform 0.2s ease;
 }
 
 .home-page .research-media img {
@@ -369,41 +370,38 @@ html {
     object-position: center;
 }
 
-.home-page .research-item:hover .research-media {
-    box-shadow: var(--home-shadow-lg);
-    transform: translateY(-3px);
-}
-
-.home-page .research-copy { display: block; margin-top: 10px; }
-.home-page .research-copy strong { display: block; font-size: 15px; line-height: 1.35; }
-.home-page .research-copy small { display: block; margin-top: 1px; color: var(--home-green-dark); font-size: 11px; font-weight: 700; }
-.home-page .research-copy > span { display: block; margin-top: 3px; color: var(--home-muted); font-size: 12px; line-height: 1.4; }
+.home-page .research-copy { display: block; margin-top: 14px; }
+.home-page .research-copy strong { display: block; font-size: 17px; line-height: 1.35; letter-spacing: -0.01em; }
+.home-page .research-copy > span { display: block; margin-top: 6px; color: var(--home-muted); font-size: 14px; line-height: 1.6; }
+.home-page .section-head-row { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 16px; margin-bottom: 24px; }
+.home-page .section-head-row .section-heading { margin-bottom: 0; }
+.home-page .section-more { color: var(--home-green-dark); font-size: 14px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
 
 /* Re-style the shared publication renderer as Rawal-like cards. */
 .home-page .pub-grid {
     display: grid;
-    gap: 10px;
+    border-top: 1px solid var(--home-border);
 }
 
 .home-page .pub-grid .item {
     display: grid;
     grid-template-columns: 220px minmax(0, 1fr);
     align-items: center;
-    gap: 18px;
+    gap: 24px;
     width: 100%;
     margin: 0;
-    padding: 16px;
-    border: 1px solid #e5e5e5;
-    border-radius: 10px;
-    background: #fff;
+    padding: 26px 0;
+    border: 0;
+    border-bottom: 1px solid var(--home-border);
+    border-radius: 0;
+    background: transparent;
     box-shadow: none;
-    transition: box-shadow 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
 
 .home-page .pub-grid .item:hover {
-    border-color: rgba(42, 127, 134, 0.4);
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
-    transform: translateY(-2px);
+    border-color: var(--home-border);
+    box-shadow: none;
+    transform: none;
 }
 
 .home-page .pub-grid .item img {
@@ -559,12 +557,12 @@ html {
         text-align: center;
     }
 
-    .home-page .hero-photo { width: 180px; margin: 0 auto; }
+    .home-page .hero-photo { width: 180px; height: auto; margin: 0 auto; }
     .home-page .hero-name { font-size: 34px; }
     .home-page .hero-links { justify-content: center; }
     .home-page .hero-bio { text-align: left; }
 
-    .home-page .research-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .home-page .research-grid { grid-template-columns: 1fr; max-width: 560px; }
 
     .home-page .pub-grid .item { grid-template-columns: 200px minmax(0, 1fr); }
 }
@@ -574,10 +572,10 @@ html {
     .home-page section { padding: 28px 0; }
     .home-page .hero { padding: 40px 0 12px; }
     .home-page .hero-name { font-size: 31px; }
-    .home-page .hero-bio { font-size: 14px; }
+    .home-page .hero-bio, .home-page .hero-tagline { font-size: 14px; }
     .home-page .hero-links { gap: 7px; }
     .home-page .hero-links a { min-height: 40px; padding: 4px 12px; }
-    .home-page .section-heading { font-size: 20px; }
+    .home-page .section-heading { font-size: 26px; }
 
     .home-page .news-item {
         grid-template-columns: 76px minmax(0, 1fr);
@@ -588,16 +586,13 @@ html {
     .home-page .news-copy { font-size: 13px; }
     .home-page .news-date { font-size: 11px; }
 
-    .home-page .research-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 16px 12px;
-    }
+    .home-page .research-grid { gap: 28px; }
 
     .home-page .pub-grid .item {
         grid-template-columns: 1fr;
         align-items: start;
         gap: 13px;
-        padding: 14px;
+        padding: 22px 0;
     }
 
     .home-page .pub-grid .item img { width: 100%; }
