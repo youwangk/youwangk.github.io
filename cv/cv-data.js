@@ -277,6 +277,7 @@ window.CV_DATA = {
         { name: "International Conference on Machine Learning (ICML)", years: "2027" },
         { name: "International Conference on Learning Representations (ICLR)", years: "2027" },
         { name: "International Conference on 3D Vision (3DV)", years: "2027" },
+        { name: "ACM SIGGRAPH Symposium on Interactive 3D Graphics and Games (I3D)", years: "2027" },
         { name: "IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)", years: "2026" },
         { name: "British Machine Vision Conference (BMVC)", years: "2024" },
       ],
