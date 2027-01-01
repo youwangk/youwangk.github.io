@@ -83,7 +83,7 @@ window.CV_DATA = {
       title: "Pohang University of Science and Technology, POSTECH",
       location: "Pohang, Korea",
       detail: "M.S. & Ph.D., Electrical Engineering (Advisor: Tae-Hyun Oh)",
-      date: "Sep. 2020 – Feb. 2027 (Exp.)",
+      date: "Sep. 2020 – Feb. 2027",
     },
     {
       title: "Pohang University of Science and Technology, POSTECH",
